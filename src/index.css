@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-deep: #B08B2E;
+  --color-gold-light: #E7D7A5;
+  --color-ivory: #F7F1E1;
+  --color-terracotta: #A56C5A;
+  --color-wood-dark: #3B2A1E;
+}
+
+@layer utilities {
+  .font-classic-serif {
+    font-family: 'Playfair Display', 'Georgia', serif;
+  }
+  .font-joining-script {
+    font-family: 'Bickham Script Pro', 'Edwardian Script ITC', 'Great Vibes', 'Georgia', cursive;
+  }
+}
